@@ -1,0 +1,32 @@
+﻿Feature,Figshare,Kaggle
+kb_press_count,Window keydown count,Window press-row count
+kb_press_hz,Press count / T,Press count / T
+kb_pause_count,Count of inter-press gaps > 2 s,Same rule
+kb_release_count,Count of release events (zero observed),Number of valid pairs
+kb_pair_count,Matched holds (zero observed),Valid holds
+kb_hold_seconds_mean,Paired hold duration; unavailable,"Release minus press, valid pairs only (mean)"
+kb_hold_seconds_std,Paired hold duration; unavailable,"Release minus press, valid pairs only (std)"
+kb_hold_seconds_median,Paired hold duration; unavailable,"Release minus press, valid pairs only (median)"
+kb_interkey_seconds_mean,Successive press-time differences (mean),Successive press-time differences (mean)
+kb_interkey_seconds_std,Successive press-time differences (std),Successive press-time differences (std)
+kb_interkey_seconds_median,Successive press-time differences (median),Successive press-time differences (median)
+kb_release_to_press_seconds_mean,Press minus last release in tab; unavailable,Press minus preceding valid pair release (mean)
+kb_release_to_press_seconds_std,Press minus last release in tab; unavailable,Press minus preceding valid pair release (std)
+kb_release_to_press_seconds_median,Press minus last release in tab; unavailable,Press minus preceding valid pair release (median)
+mouse_move_count,Count of Mouse Move events,Unavailable
+mouse_event_hz,All mouse events / T,Unavailable
+mouse_distance_pixels,Sum of valid segment lengths,Unavailable
+mouse_click_hz,Explicit Left Click and Right Click count / T,Unavailable
+mouse_idle_seconds,"Sum of max(gap − 2 s, 0)",Unavailable
+mouse_pause_count,Number of event gaps > 2 s,Unavailable
+mouse_speed_pixels_s_mean,"Valid segment speeds, pixels/s (mean)",Unavailable
+mouse_speed_pixels_s_std,"Valid segment speeds, pixels/s (std)",Unavailable
+mouse_speed_pixels_s_median,"Valid segment speeds, pixels/s (median)",Unavailable
+mouse_acceleration_pixels_s2_mean,"Successive valid speed differences / current Δt, pixels/s² (mean)",Unavailable
+mouse_acceleration_pixels_s2_std,"Successive valid speed differences / current Δt, pixels/s² (std)",Unavailable
+mouse_acceleration_pixels_s2_median,"Successive valid speed differences / current Δt, pixels/s² (median)",Unavailable
+mouse_sample_count,Unavailable,Nonnegative speed sample count
+mouse_sample_hz,Unavailable,Valid speed samples / T
+mouse_speed_source_units_mean,Unavailable,"Nonnegative speeds, source units (mean)"
+mouse_speed_source_units_std,Unavailable,"Nonnegative speeds, source units (std)"
+mouse_speed_source_units_median,Unavailable,"Nonnegative speeds, source units (median)"
