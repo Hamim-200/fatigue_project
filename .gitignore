@@ -4,3 +4,24 @@ papers/
 __pycache__/
 .env
 *.zip
+
+# Dataset files
+data/Data/*.csv
+data/Data/*.tsv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Environment variables
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
